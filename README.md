@@ -69,3 +69,14 @@ flowchart LR
         ESP_GND4["ESP32: GND"] --- LED_CAT["Cátodo Común"]
     end
 ```
+
+---
+
+## Créditos
+
+El firmware del proyecto (`proyecto/`) parte de código abierto de terceros:
+
+* **[arielslai/ESP32-Fall-Detector](https://github.com/arielslai/ESP32-Fall-Detector)** (Licencia MIT): base del firmware de detección (pico de aceleración, verificación de quietud y ventana de cancelación).
+* **[Strix007/esp32_fall-detector](https://github.com/Strix007/esp32_fall-detector)** (Licencia GPL-3.0): referencia para la calibración del MPU-6050 y la transmisión de datos por WebSocket.
+
+Los archivos originales se conservan sin modificar en `proyecto/referencias/`.
