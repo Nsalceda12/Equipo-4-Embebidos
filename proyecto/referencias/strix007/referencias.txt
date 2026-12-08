@@ -1,0 +1,3 @@
+- **arielslai/ESP32-Fall-Detector** (Licencia MIT): [https://github.com/arielslai/ESP32-Fall-Detector](https://github.com/arielslai/ESP32-Fall-Detector) — Archivos conservados en `proyecto/referencias/arielslai/` (`Fall_Detector.ino`, `Messaging_System.ino`, `LICENSE`).
+- **Strix007/esp32_fall-detector** (Licencia GPL-3.0): [https://github.com/Strix007/esp32_fall-detector](https://github.com/Strix007/esp32_fall-detector) — Archivos conservados en `proyecto/referencias/strix007/` (`stream_websocket.ino`, `README.org`).
+- **Documentación oficial de ESP32 / Arduino-ESP32 e InvenSense MPU-6050**.

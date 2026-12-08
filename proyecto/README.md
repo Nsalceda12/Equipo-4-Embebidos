@@ -84,7 +84,7 @@ A partir del análisis conceptual de ambos repositorios, se escribió desde cero
 
 ## 7. Conclusiones individuales
 
-- **Lizett:** Trabajar con el sensor MPU-6050 y el ESP32 me permitió ver cómo la orientación, la estabilidad del cableado I2C y la calibración en reposo influyen directamente en la confiabilidad de las lecturas inerciales. Organizar las evidencias y respaldar los archivos de referencia en `proyecto/referencias/` facilita verificar el origen de cada parte del trabajo y preparar pruebas físicas ordenadas.
+- **Lizett:** Trabajar con el sensor MPU-6050 y el ESP32 me permitió ver cómo la orientación, la estabilidad del cableado I2C y la calibración en reposo influyen directamente en la confiabilidad de las lecturas inerciales. Organizar las evidencias y respaldar los archivos de referencia en `proyecto/referencias/` facilita verificar el origen de cada parte del trabajo y preparar pruebas físicas (no se hicieron)
 - **Norma Angélica:** Escribir el sketch `detector_caidas.ino` desde cero con una máquina de estados y temporización basada en `millis()` me ayudó a evitar bloqueos durante las esperas de quietud y cancelación. Además, mantener la licencia MIT y los créditos de los repositorios de referencia mientras el firmware principal es código propio deja el repositorio claro, ordenado y fácil de auditar.
 - **Gael Antonio:** Comparar el comportamiento esperado ante movimientos cotidianos frente a eventos de impacto con reposo posterior evidenció la importancia de combinar umbrales de aceleración con ventanas temporales y cancelación manual para reducir falsas alarmas. Contar con las carpetas `proyecto/datos/` y `proyecto/evidencias/` sienta la base para documentar de forma cuantitativa las futuras pruebas del prototipo.
 
