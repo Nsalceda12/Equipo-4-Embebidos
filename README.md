@@ -90,6 +90,9 @@ flowchart LR
 
 * [Documentación](https://github.com/Nsalceda12/Equipo-4-Embebidos/blob/main/proyecto/Documentaci%C3%B3n/Documentacion_Detector_Caidas_Equipo4.pdf)
 
+## Prácticas
+
+* [Práctica 1: Plataforma y medición](https://github.com/Nsalceda12/Equipo-4-Embebidos/blob/main/pr%C3%A1cticas/p01-plataforma/README.md)
 
 ## Créditos
 
