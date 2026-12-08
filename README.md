@@ -90,6 +90,10 @@ flowchart LR
 
 * [Documentación](https://github.com/Nsalceda12/Equipo-4-Embebidos/blob/main/proyecto/Documentaci%C3%B3n/Documentacion_Detector_Caidas_Equipo4.pdf)
 
+## Simulación del proyecto
+
+https://wokwi.com/projects/482855174492909569
+
 ## Prácticas
 
 * [Práctica 1: Plataforma y medición](https://github.com/Nsalceda12/Equipo-4-Embebidos/blob/main/pr%C3%A1cticas/p01-plataforma/README.md)
