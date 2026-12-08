@@ -75,6 +75,8 @@ A partir del análisis conceptual de ambos repositorios, se escribió desde cero
 
 ## Documentación
 
+* [Propuesta: Detector de caídas - Equipo 4](https://github.com/Nsalceda12/Equipo-4-Embebidos/blob/main/proyecto/Documentaci%C3%B3n/Documentacion_Detector_Caidas_Equipo4.pdf)
+
 * [Documentación](https://github.com/Nsalceda12/Equipo-4-Embebidos/blob/main/proyecto/Documentaci%C3%B3n/Documentacion_Detector_Caidas_Equipo4.pdf)
 
 - **Evidencias visuales del montaje y pruebas:** `proyecto/evidencias/device.jpg`, `proyecto/evidencias/log.png`, `proyecto/evidencias/prueba.png`, `proyecto/evidencias/arduino.png` y `proyecto/evidencias/ESP32.png`.
