@@ -73,18 +73,18 @@ flowchart LR
 ---
 ## Fotografías y capturas
 
-* [Diagrama en Protoboard](proyecto/evidencias/Protoboard.png)
-* [Montaje físico con ESP32](proyecto/evidencias/ESP32.png)
-* [Evidencia 1](proyecto/evidencias/1.png)
-* [Evidencia 2](proyecto/evidencias/2.jpeg)
-* [Evidencia 3](proyecto/evidencias/3.jpeg)
-* [Evidencia 4](proyecto/evidencias/4.jpeg)
+* [Diagrama en Protoboard](https://github.com/Nsalceda12/Equipo-4-Embebidos/blob/main/proyecto/evidencias/Protoboard.png)
+* [Montaje físico con ESP32](https://github.com/Nsalceda12/Equipo-4-Embebidos/blob/main/proyecto/evidencias/ESP32.png)
+* [Evidencia 1](https://github.com/Nsalceda12/Equipo-4-Embebidos/blob/main/proyecto/evidencias/1.png)
+* [Evidencia 2](https://github.com/Nsalceda12/Equipo-4-Embebidos/blob/main/proyecto/evidencias/2.jpeg)
+* [Evidencia 3](https://github.com/Nsalceda12/Equipo-4-Embebidos/blob/main/proyecto/evidencias/3.jpeg)
+* [Evidencia 4](https://github.com/Nsalceda12/Equipo-4-Embebidos/blob/main/proyecto/evidencias/4.jpeg)
 
 ## Videos
 
-* [Demostración del Detector Personal de Caídas](proyecto/evidencias/DDC.mp4)
+* [Demostración del Detector Personal de Caídas](https://github.com/Nsalceda12/Equipo-4-Embebidos/blob/main/proyecto/evidencias/DDC.mp4)
 
-## Documenatción
+## Documentación
 
 ## Créditos
 
