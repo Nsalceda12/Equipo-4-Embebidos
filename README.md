@@ -72,6 +72,21 @@ flowchart LR
 
 ---
 
+## Fotografías y capturas
+
+* [Diagrama en Protoboard](evidencias/Protoboard.png)
+* [Montaje físico con ESP32](evidencias/ESP32.png)
+* [Evidencia 1](evidencias/1.png)
+* [Evidencia 2](evidencias/2.jpeg)
+* [Evidencia 3](evidencias/3.jpeg)
+* [Evidencia 4](evidencias/4.jpeg)
+
+## Videos
+
+* [Demostración del Detector Personal de Caídas](evidencias/DDC.mp4)
+
+## Documenatción
+
 ## Créditos
 
 El firmware del proyecto (`proyecto/`) parte de código abierto de terceros:
