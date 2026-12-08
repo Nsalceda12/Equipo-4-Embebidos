@@ -60,17 +60,18 @@ A partir del análisis conceptual de ambos repositorios, se escribió desde cero
 
 ## 6. Evidencias
 
-### esp32 Fall Detector With mpu6050
+## Fotografías y capturas
 
-![esp32 Fall Detector With mpu6050](https://raw.githubusercontent.com/Nsalceda12/Equipo-4-Embebidos/main/proyecto/evidencias/device.jpg)
+* [Diagrama en Protoboard](proyecto/evidencias/Protoboard.png)
+* [Montaje físico con ESP32](proyecto/evidencias/ESP32.png)
+* [Evidencia 1](proyecto/evidencias/1.png)
+* [Evidencia 2](proyecto/evidencias/2.jpeg)
+* [Evidencia 3](proyecto/evidencias/3.jpeg)
+* [Evidencia 4](proyecto/evidencias/4.jpeg)
 
-![Registro de pruebas](https://raw.githubusercontent.com/Nsalceda12/Equipo-4-Embebidos/main/proyecto/evidencias/log.png)
+## Videos
 
-![Prueba física](https://raw.githubusercontent.com/Nsalceda12/Equipo-4-Embebidos/main/proyecto/evidencias/prueba.png)
-
-![Entorno Arduino](https://raw.githubusercontent.com/Nsalceda12/Equipo-4-Embebidos/main/proyecto/evidencias/arduino.png)
-
-![Conexiones ESP32](https://raw.githubusercontent.com/Nsalceda12/Equipo-4-Embebidos/main/proyecto/evidencias/ESP32.png)
+* [Demostración del Detector Personal de Caídas](proyecto/evidencias/DDC.mp4)
 
 - **Evidencias visuales del montaje y pruebas:** `proyecto/evidencias/device.jpg`, `proyecto/evidencias/log.png`, `proyecto/evidencias/prueba.png`, `proyecto/evidencias/arduino.png` y `proyecto/evidencias/ESP32.png`.
 - **Archivos de referencia de `arielslai/ESP32-Fall-Detector`:**

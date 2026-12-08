@@ -71,19 +71,18 @@ flowchart LR
 ```
 
 ---
-
 ## Fotografías y capturas
 
-* [Diagrama en Protoboard](evidencias/Protoboard.png)
-* [Montaje físico con ESP32](evidencias/ESP32.png)
-* [Evidencia 1](evidencias/1.png)
-* [Evidencia 2](evidencias/2.jpeg)
-* [Evidencia 3](evidencias/3.jpeg)
-* [Evidencia 4](evidencias/4.jpeg)
+* [Diagrama en Protoboard](proyecto/evidencias/Protoboard.png)
+* [Montaje físico con ESP32](proyecto/evidencias/ESP32.png)
+* [Evidencia 1](proyecto/evidencias/1.png)
+* [Evidencia 2](proyecto/evidencias/2.jpeg)
+* [Evidencia 3](proyecto/evidencias/3.jpeg)
+* [Evidencia 4](proyecto/evidencias/4.jpeg)
 
 ## Videos
 
-* [Demostración del Detector Personal de Caídas](evidencias/DDC.mp4)
+* [Demostración del Detector Personal de Caídas](proyecto/evidencias/DDC.mp4)
 
 ## Documenatción
 
