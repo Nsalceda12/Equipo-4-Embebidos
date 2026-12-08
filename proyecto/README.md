@@ -71,7 +71,7 @@ A partir del análisis conceptual de ambos repositorios, se escribió desde cero
 
 ## Videos
 
-* [Demostración del Detector Personal de Caídas](https://github.com/Nsalceda12/Equipo-4-Embebidos/blob/main/proyecto/evidencias/DDC.mp4)
+* [Demostración del Detector Personal de Caídas](https://github.com/Nsalceda12/Equipo-4-Embebidos/blob/main/proyecto/evidencias/Video.txt)
 
 ## Documentación
 
