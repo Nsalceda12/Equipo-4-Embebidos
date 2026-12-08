@@ -86,7 +86,7 @@ flowchart LR
 
 ## Documentación
 
-* [Documentación] (https://github.com/Nsalceda12/Equipo-4-Embebidos/blob/main/proyecto/Documentación/Documentacion_Detector_Caidas_Equipo4.pdf)
+* [Documentación](https://github.com/Nsalceda12/Equipo-4-Embebidos/blob/main/proyecto/Documentaci%C3%B3n/Documentacion_Detector_Caidas_Equipo4.pdf)
 
 ## Créditos
 
