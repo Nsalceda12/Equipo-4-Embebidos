@@ -75,6 +75,8 @@ A partir del análisis conceptual de ambos repositorios, se escribió desde cero
 
 ## Documentación
 
+* [Documentación] (https://github.com/Nsalceda12/Equipo-4-Embebidos/blob/main/proyecto/Documentación/Documentacion_Detector_Caidas_Equipo4.pdf)
+
 - **Evidencias visuales del montaje y pruebas:** `proyecto/evidencias/device.jpg`, `proyecto/evidencias/log.png`, `proyecto/evidencias/prueba.png`, `proyecto/evidencias/arduino.png` y `proyecto/evidencias/ESP32.png`.
 - **Archivos de referencia de `arielslai/ESP32-Fall-Detector`:**
   - `proyecto/referencias/arielslai/Fall_Detector/Fall_Detector.ino`

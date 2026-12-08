@@ -86,6 +86,8 @@ flowchart LR
 
 ## Documentación
 
+* [Documentación] (https://github.com/Nsalceda12/Equipo-4-Embebidos/blob/main/proyecto/Documentación/Documentacion_Detector_Caidas_Equipo4.pdf)
+
 ## Créditos
 
 El firmware del proyecto (`proyecto/`) parte de código abierto de terceros:
